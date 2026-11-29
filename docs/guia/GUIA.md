@@ -158,7 +158,7 @@ A captura é a "planta" exata dos botões: ela tem o mesmo número de pontos (pi
 
 ### Passo 3 — Marcar os botões
 
-Abra o arquivo `ferramentas/marcador-de-botoes.html` no navegador do computador (dois cliques).
+Abra o arquivo `ferramentas/marcador-de-botoes.html` no navegador do computador (dois cliques). *(Esta ferramenta ainda não está publicada neste repositório.)*
 Carregue a captura, informe quantas linhas e colunas de botões o app tem, e arraste o mouse do
 canto do primeiro botão até o canto do último. A ferramenta mostra os furos em vermelho por cima
 da imagem. Se faltar algo (como a barra onde aparece a frase), marque como "abertura extra".
@@ -184,7 +184,7 @@ campo `layout` pelo que saiu do marcador. Os arquivos prontos aparecem em `saida
 - `.stl`: para a impressora 3D;
 - `RESUMO.md`: tamanho de cada furo, tamanho das peças e avisos.
 
-Detalhes técnicos em [gerador/LEIA-ME.md](../../gerador/LEIA-ME.md).
+O gerador ainda não está publicado neste repositório; os arquivos de `saida/` são exemplos já gerados por ele.
 
 ### Passo 5 — Cortar ou imprimir
 
