@@ -1,0 +1,93 @@
+{
+  "nome": "exemplo-tab-a9plus-fita",
+  "tablet": {
+    "nome": "Samsung Galaxy Tab A9+ (SM-X210/X216), deitado com a câmera frontal em cima",
+    "fonte": "Largura, altura, espessura e resolução: ficha técnica Samsung/GSMArena. Área da tela, posição da tela, raio do canto e câmera: CALCULADOS/ESTIMADOS, medir no aparelho antes de cortar.",
+    "largura": 257.1,
+    "altura": 168.7,
+    "espessura": 6.9,
+    "raio_canto": 10.0,
+    "tela": {
+      "largura": 236.9,
+      "altura": 148.1,
+      "x": 10.1,
+      "y": 10.3,
+      "px_largura": 1920,
+      "px_altura": 1200
+    },
+    "recortes": [
+      {
+        "nome": "câmera frontal",
+        "tipo": "circulo",
+        "x": 128.55,
+        "y": 5.2,
+        "d": 7
+      }
+    ]
+  },
+  "layout": {
+    "observacao": "LAYOUT DE EXEMPLO (barra de mensagem + grade 4x6). Não é o layout do Matraquinha nem de outro app: substitua pelos números tirados da captura de tela do app real.",
+    "unidade": "px",
+    "abertura_extra": [
+      {
+        "nome": "barra de mensagem",
+        "x": 20,
+        "y": 20,
+        "w": 1880,
+        "h": 140
+      }
+    ],
+    "grade": {
+      "x0": 20,
+      "y0": 190,
+      "x1": 1900,
+      "y1": 1180,
+      "linhas": 4,
+      "colunas": 6,
+      "espaco": 24,
+      "pular": []
+    },
+    "celulas": []
+  },
+  "placa": {
+    "espessura": 3.0,
+    "recuo_furo": 1.0,
+    "raio_furo": 3.0,
+    "chanfro": 1.5,
+    "chanfro_escalonado": true
+  },
+  "fixacao": {
+    "metodo": "fita",
+    "marcas_fita": [
+      [
+        20,
+        2,
+        30,
+        6
+      ],
+      [
+        207,
+        2,
+        30,
+        6
+      ],
+      [
+        20,
+        160.7,
+        30,
+        6
+      ],
+      [
+        207,
+        160.7,
+        30,
+        6
+      ]
+    ]
+  },
+  "avisos": [
+    "Medidas de tela, raio do canto e câmera são estimativas: confira com a FICHA DE MEDIÇÃO antes de cortar.",
+    "O layout é de exemplo. Troque pelo layout do app real (ver docs/guia).",
+    "Nada disto foi testado com usuário ainda."
+  ]
+}

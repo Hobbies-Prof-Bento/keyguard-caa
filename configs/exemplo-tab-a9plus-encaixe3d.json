@@ -1,0 +1,122 @@
+{
+  "nome": "exemplo-tab-a9plus-encaixe3d",
+  "tablet": {
+    "nome": "Samsung Galaxy Tab A9+ (SM-X210/X216), deitado com a câmera frontal em cima",
+    "fonte": "Largura, altura, espessura e resolução: ficha técnica Samsung/GSMArena. Área da tela, posição da tela, raio do canto e câmera: CALCULADOS/ESTIMADOS, medir no aparelho antes de cortar.",
+    "largura": 257.1,
+    "altura": 168.7,
+    "espessura": 6.9,
+    "raio_canto": 10.0,
+    "tela": {
+      "largura": 236.9,
+      "altura": 148.1,
+      "x": 10.1,
+      "y": 10.3,
+      "px_largura": 1920,
+      "px_altura": 1200
+    },
+    "recortes": [
+      {
+        "nome": "câmera frontal",
+        "tipo": "circulo",
+        "x": 128.55,
+        "y": 5.2,
+        "d": 7
+      }
+    ]
+  },
+  "layout": {
+    "observacao": "LAYOUT DE EXEMPLO (barra de mensagem + grade 4x6). Não é o layout do Matraquinha nem de outro app: substitua pelos números tirados da captura de tela do app real.",
+    "unidade": "px",
+    "abertura_extra": [
+      {
+        "nome": "barra de mensagem",
+        "x": 20,
+        "y": 20,
+        "w": 1880,
+        "h": 140
+      }
+    ],
+    "grade": {
+      "x0": 20,
+      "y0": 190,
+      "x1": 1900,
+      "y1": 1180,
+      "linhas": 4,
+      "colunas": 6,
+      "espaco": 24,
+      "pular": []
+    },
+    "celulas": []
+  },
+  "placa": {
+    "espessura": 4.0,
+    "recuo_furo": 1.0,
+    "raio_furo": 3.0,
+    "chanfro": 1.5
+  },
+  "fixacao": {
+    "metodo": "encaixe3d",
+    "folga": 0.4,
+    "folga_z": 0.3,
+    "parede": 2.0,
+    "trava": 1.2,
+    "saia": true,
+    "aberturas_laterais": [
+      {
+        "nome": "porta USB-C (a medir)",
+        "lado": "direita",
+        "inicio": 64.35,
+        "comprimento": 40
+      },
+      {
+        "nome": "botões liga/volume (a medir)",
+        "lado": "cima",
+        "inicio": 180,
+        "comprimento": 60
+      }
+    ],
+    "travas": [
+      [
+        "cima",
+        30,
+        25
+      ],
+      [
+        "cima",
+        100,
+        25
+      ],
+      [
+        "baixo",
+        30,
+        25
+      ],
+      [
+        "baixo",
+        116,
+        25
+      ],
+      [
+        "baixo",
+        200,
+        25
+      ],
+      [
+        "esquerda",
+        70,
+        30
+      ],
+      [
+        "direita",
+        120,
+        30
+      ]
+    ]
+  },
+  "avisos": [
+    "Medidas de tela, raio do canto e câmera são estimativas: confira com a FICHA DE MEDIÇÃO antes de cortar.",
+    "O layout é de exemplo. Troque pelo layout do app real (ver docs/guia).",
+    "Nada disto foi testado com usuário ainda."
+  ]
+}
